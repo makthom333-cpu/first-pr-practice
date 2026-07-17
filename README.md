@@ -2,7 +2,7 @@
 
 A tiny Python utility for generating friendly greetings.
 
-## Instalation
+## Installation
 
 ```bash
 pip install -e .
